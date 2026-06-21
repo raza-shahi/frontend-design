@@ -1,0 +1,50 @@
+.carousel-inner .carousel-item img {
+  height: 100vh;
+}
+
+.gallery-img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: 0.4s;
+  cursor: pointer;
+}
+
+.gallery-img:hover {
+  transform: scale(1.03);
+}
+
+.large-img {
+  height: 420px;
+}
+
+.small-img {
+  height: 205px;
+}
+
+.bottom-img {
+  height: 320px;
+}
+
+#btn-back-to-top {
+  display: none;
+  z-index: 99; /* Keeps the button on top of other content */
+}
+
+
+@media screen and (max-width: 480px) {
+  .carousel-inner .carousel-item img {
+    height: 300px;
+  }
+}
+
+@media(max-width:991px) {
+
+  .large-img{
+    height: 200px;
+  }
+  .small-img,
+  .bottom-img {
+    height: 100px;
+  }
+}
